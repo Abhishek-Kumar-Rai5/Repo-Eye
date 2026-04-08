@@ -1,6 +1,4 @@
-# 📊 Metrics [<img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=280144&theme=dark" alt="" align="right" width="190" height="41">](https://www.producthunt.com/posts/github-metrics?utm_source=badge-featured&utm_medium=badge&utm_source=badge-github-metrics)
-
-[![Continuous integration](https://github.com/lowlighter/metrics/actions/workflows/ci.yml/badge.svg)](https://github.com/lowlighter/metrics/actions/workflows/ci.yml)
+# 📊 Metrics 
 
 Generate metrics that can be embedded everywhere, including your GitHub profile readme! Supports users, organizations, and even repositories!
 
@@ -243,38 +241,6 @@ Generate metrics that can be embedded everywhere, including your GitHub profile 
       </td>
   </tr>
   <tr>
-    <th><a href="source/plugins/stackoverflow/README.md">🗨️ Stack Overflow</a></th>
-    <th><a href="source/plugins/anilist/README.md">🌸 Anilist watch list and reading list</a></th>
-  </tr>
-  <tr>
-        <td  align="center">
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.stackoverflow.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </td>
-        <td  align="center">
-        <details open><summary>For anime watchers</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.anilist.svg" alt=""></img></details>
-        <details><summary>For manga readers</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.anilist.manga.svg" alt=""></img></details>
-        <details open><summary>For waifus simp</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.anilist.characters.svg" alt=""></img></details>
-        <img width="900" height="1" alt="">
-      </td>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/music/README.md">🎼 Music activity and suggestions</a></th>
-    <th><a href="source/plugins/posts/README.md">✒️ Recent posts</a></th>
-  </tr>
-  <tr>
-        <td  align="center">
-        <details open><summary>Random tracks from a playlist</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.music.playlist.svg" alt=""></img></details>
-        <details open><summary>Recently listened</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.music.recent.svg" alt=""></img></details>
-        <img width="900" height="1" alt="">
-      </td>
-        <td  align="center">
-        <details open><summary>Latest posts width description and cover image</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.posts.full.svg" alt=""></img></details>
-        <details><summary>Latest posts</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.posts.svg" alt=""></img></details>
-        <img width="900" height="1" alt="">
-      </td>
-  </tr>
-  <tr>
     <th><a href="source/plugins/rss/README.md">🗼 Rss feed</a></th>
     <th><a href="source/plugins/wakatime/README.md">⏰ WakaTime</a></th>
   </tr>
@@ -289,93 +255,6 @@ Generate metrics that can be embedded everywhere, including your GitHub profile 
       </td>
   </tr>
   <tr>
-    <th><a href="source/plugins/leetcode/README.md">🗳️ Leetcode</a></th>
-    <th><a href="source/plugins/steam/README.md">🕹️ Steam</a></th>
-  </tr>
-  <tr>
-        <td  align="center">
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.leetcode.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </td>
-        <td  align="center">
-        <details open><summary>Recently played games</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.steam.svg" alt=""></img></details>
-        <details><summary>Profile and detailed game history</summary><img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.steam.full.svg" alt=""></img></details>
-        <img width="900" height="1" alt="">
-      </td>
-  </tr>
-  <tr>
-    <th colspan="2" align="center">
-      <a href="/source/plugins/community/README.md">🎲 See also community plugins</a>
-    </th>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/community/16personalities/README.md">🧠 16personalities</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.16personalities.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-    <th><a href="source/plugins/community/chess/README.md">♟️ Chess</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.chess.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/community/crypto/README.md">🪙 Crypto</a><br><sup>by <a href="https://github.com/dajneem23">@dajneem23</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://via.placeholder.com/468x60?text=No%20preview%20available" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-    <th><a href="source/plugins/community/fortune/README.md">🥠 Fortune</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.fortune.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/community/nightscout/README.md">💉 Nightscout</a><br><sup>by <a href="https://github.com/legoandmars">@legoandmars</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/legoandmars/legoandmars/blob/master/metrics.plugin.nightscout.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-    <th><a href="source/plugins/community/poopmap/README.md">💩 PoopMap plugin</a><br><sup>by <a href="https://github.com/matievisthekat">@matievisthekat</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/matievisthekat/matievisthekat/blob/master/metrics.plugin.poopmap.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/community/screenshot/README.md">📸 Website screenshot</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.screenshot.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-    <th><a href="source/plugins/community/splatoon/README.md">🦑 Splatoon</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.splatoon.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-  </tr>
-  <tr>
-    <th><a href="source/plugins/community/stock/README.md">💹 Stock prices</a><br><sup>by <a href="https://github.com/lowlighter">@lowlighter</a></sup>
-      <details><summary>Render example</summary>
-        <img alt="" width="400" src="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.stock.svg" alt=""></img>
-        <img width="900" height="1" alt="">
-      </details>
-    </th>
-    <th>
-    </th>
-  </tr>
-  <tr>
-    <th colspan="2" align="center">
       <h3><a href="/README.md#%EF%B8%8F-templates">🖼️ And even more with 4+ templates!</a></h3>
     </th>
   </tr>
@@ -431,7 +310,6 @@ Generate metrics that can be embedded everywhere, including your GitHub profile 
   </tr>
   <tr>
     <td align="center" colspan="2">
-      Test latest features and patches on <code><a href="https://beta-metrics.lecoq.io">🧪 Metrics beta</a></code>!
     </td>
   </tr>
   <tr>
@@ -472,16 +350,6 @@ Additional resources for setup:
 * [🏦 Configure metrics for organizations](/.github/readme/partials/documentation/organizations.md)
 * [🏠 Run metrics on self-hosted runners](/.github/readme/partials/documentation/selfhosted.md)
 * [🧰 Template/Plugin compatibility matrix](/.github/readme/partials/documentation/compatibility.md)
-## 🖼️ Templates
-
-Templates lets you change general appearance of rendered metrics.
-
-
-* [📗 Classic template <sub>`classic`</sub>](/source/templates/classic/README.md)
-* [📘 Repository template <sub>`repository`</sub>](/source/templates/repository/README.md)
-* [📙 Terminal template <sub>`terminal`</sub>](/source/templates/terminal/README.md)
-* [📒 Markdown template <sub>`markdown`</sub>](/source/templates/markdown/README.md)
-* [📕 Community templates <sub>`community`</sub>](/source/templates/community/README.md)
 
 ## 🧩 Plugins
 
@@ -561,14 +429,5 @@ If you are interested in contributing, the following resources may interest you:
 
 Use [`💬 discussions`](https://github.com/lowlighter/metrics/discussions) for feedback, new features suggestions, bugs reports or to request help for installation.
 
-
-## 📜 License
-
-```
-MIT License
-Copyright (c) 2020-present lowlighter
-```
-
-![Sponsors](https://github.com/lowlighter/metrics/blob/examples/metrics.sponsors.svg)
 
 
